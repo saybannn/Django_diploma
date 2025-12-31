@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block title %}Головна{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <h2>Ласкаво просимо на навчальний веб-ресурс</h2>
+    <p>Оберіть розділ для ознайомлення з матеріалами.</p>
+</section>
+
+<section class="cards">
+    <article class="card">
+        <h3>Лекція</h3>
+        <p>Теоретична частина з поясненням основних понять та алгоритмів.</p>
+        <a href="{% url 'lecture' %}" class="btn">Відкрити</a>
+    </article>
+
+    <article class="card">
+        <h3>Презентація</h3>
+        <p>Наглядовий матеріал із ключовими тезами.</p>
+        <a href="{% url 'presentation' %}" class="btn">Переглянути</a>
+    </article>
+
+    <article class="card">
+        <h3>Програмні реалізації</h3>
+        <p>Практичні приклади реалізації алгоритмів пошуку зразка.</p>
+        <a href="{% url 'implementations' %}" class="btn">Перейти</a>
+    </article>
+</section>
+{% endblock %}
